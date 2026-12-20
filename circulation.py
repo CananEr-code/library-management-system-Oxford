@@ -6,7 +6,7 @@ import sqlite3
 LOAN_DAYS = 14
 MAX_LOANS = 4
 MAX_RENEWALS = 1
-DAILY_FINE = 50  # EUR cents
+DAILY_FINE = 50  # GBP pence; legacy _cents fields store minor currency units
 FINE_CAP = 2000
 BLOCK_AT = 1000
 
@@ -159,7 +159,7 @@ class Circulation:
             if any(late_days(l["due"], today) for l in active):
                 raise LibraryError("Return overdue books before borrowing more.")
             if self._balance(db, member_id) >= BLOCK_AT:
-                raise LibraryError("Settle outstanding fines of €10 or more before borrowing.")
+                raise LibraryError("Settle outstanding fines of £10 or more before borrowing.")
             if len(active) >= MAX_LOANS:
                 raise LibraryError("The member already has the maximum of four active loans.")
             if any(l["title_id"] == title_id for l in active):

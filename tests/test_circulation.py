@@ -53,7 +53,7 @@ class CirculationTests(unittest.TestCase):
         loan=self.lib.checkout(self.title,self.alex)
         self.move(80)
         self.assertEqual(self.lib.return_book(loan)["fine_cents"],2000)
-        with self.assertRaisesRegex(LibraryError,"fines"):
+        with self.assertRaisesRegex(LibraryError,"£10"):
             self.lib.checkout(self.title,self.alex)
         self.lib.settle(loan)
         self.lib.checkout(self.title,self.alex)

@@ -12,8 +12,8 @@ Library members need to discover titles, know where they are and understand avai
 | F03 | Register a title | Required metadata and 1–20 unique physical copies are created; duplicate ISBN is rejected. |
 | F04 | Register a member | Name and unique email required; view member account and past loans. |
 | F05 | Check out | Existing title/member; available copy; due date = checkout + 14 days. SQLite prevents simultaneous loans of a single copy. |
-| F06 | Enforce eligibility | Reject duplicate title loan, more than four active loans, active overdue loan, assessed unpaid fees ≥ €10, and copies reserved for others. |
-| F07 | Check in | On-time return closes loan without a fee. Late returns assess €0.50/day, maximum €20. Double return rejected. |
+| F06 | Enforce eligibility | Reject duplicate title loan, more than four active loans, active overdue loan, assessed unpaid fees ≥ £10, and copies reserved for others. |
+| F07 | Check in | On-time return closes loan without a fee. Late returns assess £0.50/day, maximum £20. Double return rejected. |
 | F08 | Renew | Extend the previous due date by 14 days once; reject overdue or reserved titles. |
 | F09 | Reserve and collect | First-come-first-served by hold ID; count free copies against queue position; fulfill the correct hold on checkout. Duplicate holds rejected. |
 | F10 | Cancel a reservation | Release a queue position; recompute which members may collect. |
@@ -32,7 +32,7 @@ erDiagram
   MEMBERS ||--o{ HOLDS : requests
 ```
 
-A title describes a publication; copies represent distinct physical items. Availability is derived from active loans and waiting holds, not a mutable boolean. Monetary amounts are integer euro cents. A partial unique SQLite index prevents two unreturned loans for one copy. Writes use immediate transactions; service-level rules are checked inside the same transaction. Holds retain fulfilled/cancelled status in storage, while the interface displays the active queue.
+A title describes a publication; copies represent distinct physical items. Availability is derived from active loans and waiting holds, not a mutable boolean. Monetary amounts are integer British pence (existing `_cents` field names denote minor currency units). A partial unique SQLite index prevents two unreturned loans for one copy. Writes use immediate transactions; service-level rules are checked inside the same transaction. Holds retain fulfilled/cancelled status in storage, while the interface displays the active queue.
 
 ## Non-functional goals
 - Easy local setup using Python standard library only.
