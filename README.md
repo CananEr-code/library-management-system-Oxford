@@ -4,9 +4,9 @@ A runnable library circulation prototype that models the everyday work of a univ
 
 ## Academic Context — University of Oxford (2018)
 
-In 2018, I worked on a Library Management System as part of a four-person Software Engineering team at the University of Oxford. We applied design-thinking principles to explore the needs of library users and design a system that supports everyday library operations.
+In 2018, I served as the project leader of a four-person Software Engineering team at the University of Oxford, where we developed a Library Management System. We applied design-thinking principles to understand the needs of library users and design a system that supports everyday library operations.
 
-For my portfolio, I have revisited the project through an AI-assisted reconstruction and extension, expanding it into an interactive browser-based application. This repository is a modern implementation, not the original 2018 team submission. I credit the original academic project to all four team members.
+This AI-assisted portfolio edition revisits and extends our 2018 academic project into an interactive browser-based application, building on its original concept and collaborative design process. The academic project was a joint effort by all four team members.
 
 ## Run the application
 
@@ -83,4 +83,4 @@ Coverage includes checkout and return, due-date boundaries, overdue fees and cap
 
 ## Scope and limitations
 
-Local educational demonstration only; no authentication, real borrower records, payment gateway, email reminders, reservation expiry, barcode scanner, external ISBN lookup or production hosting. Demo identifiers are not real ISBNs and sample member addresses use the reserved example.test domain. The earlier JSON-based CLI has its own separate data store. No original team's implementation details or user-research results have been fabricated.
+Local educational demonstration only; no authentication, real borrower records, payment gateway, email reminders, reservation expiry, barcode scanner, external ISBN lookup or production hosting. Demo identifiers are not real ISBNs and sample member addresses use the reserved example.test domain. The earlier JSON-based CLI has its own separate data store. The example lending policies and demonstration records are illustrative.
