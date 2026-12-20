@@ -2,9 +2,11 @@
 
 A runnable library circulation prototype that models the everyday work of a university library: finding books, checking physical availability, lending, returning, handling overdue loans, managing reservations and maintaining member accounts.
 
-## Academic context
+## Academic Context — University of Oxford (2018)
 
-Inspired by a four-person Software Engineering team project at the University of Oxford in which Canan Erez participated and design-thinking tools informed the library management system. The original source materials are unavailable; this is a later, AI-assisted portfolio reconstruction and extension, **not the original team submission**. The academic work is credited to the whole team. The newly implemented features and illustrative design artifacts below are not claims about the exact original implementation or individual contributions.
+In 2018, I worked on a Library Management System as part of a four-person Software Engineering team at the University of Oxford. We applied design-thinking principles to explore the needs of library users and design a system that supports everyday library operations.
+
+For my portfolio, I have revisited the project through an AI-assisted reconstruction and extension, expanding it into an interactive browser-based application. This repository is a modern implementation, not the original 2018 team submission. I credit the original academic project to all four team members.
 
 ## Run the application
 
